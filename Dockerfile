@@ -2,7 +2,7 @@
 # check=error=true
 
 # ===== Tools Stage =====
-FROM public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261120.0@sha256:5c38fd85b00ce8c094315d9b71f671f880052314a22bd25f1a027821bf61d9d7 AS tools
+FROM public.ecr.aws/amazonlinux/amazonlinux:2023.12.20261127.0@sha256:47a249649c57ca32b2d4bd5f46149383d5852610eb2c6230e33ce9c3ab8c8459 AS tools
 
 ARG version=21.0.13.1.2-1
 ARG package_version=1
